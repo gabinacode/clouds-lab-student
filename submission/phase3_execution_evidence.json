@@ -1,0 +1,409 @@
+{
+  "recorded_at": "2026-11-22T13:53:52.053635+00:00",
+  "scope": "Phase 3 Tasks 4-6; later Spark/Colab/report tasks remain pending",
+  "project": "project-80ae182a-7f1d-4d03-927",
+  "region": "us-central1",
+  "deployment_diagnosis": {
+    "failed_build": "462b6ce4-79f1-4851-b8f7-c448ff60300d",
+    "failed_step": "fetch",
+    "exit_code": 3,
+    "build_service_account": "321318688734-compute@developer.gserviceaccount.com",
+    "denied_source": "gs://gcf-v2-sources-321318688734-us-central1/mr-worker/function-source.zip",
+    "denied_permission": "storage.objects.get",
+    "build_diagnostic": "Access to bucket gcf-v2-sources-321318688734-us-central1 denied. You must grant Storage Object Viewer permission to 321318688734-compute@developer.gserviceaccount.com.",
+    "builder_role_granted_at": "2026-11-22T13:41:22.479707Z",
+    "failed_fetch_started_at": "2026-11-22T13:41:41.548577364Z",
+    "diagnosis": "IAM propagation delay inferred from the recent builder grant, source read denial, and a successful redeployment without changing IAM. The existing builder role includes storage.objects.get.",
+    "iam_changes_applied": [],
+    "fix_applied": "Redeployed the worker after the existing role grant had propagated.",
+    "successful_build": "projects/321318688734/locations/us-central1/builds/55fdd66b-4676-4d83-971a-c021b0a50c77",
+    "references": [
+      "https://docs.cloud.google.com/iam/docs/access-change-propagation",
+      "https://docs.cloud.google.com/build/docs/cloud-build-service-account"
+    ]
+  },
+  "worker": {
+    "name": "projects/project-80ae182a-7f1d-4d03-927/locations/us-central1/functions/mr-worker",
+    "state": "ACTIVE",
+    "environment": "GEN_2",
+    "runtime": "python311",
+    "entry_point": "mr_worker",
+    "service_account": "mr-runner@project-80ae182a-7f1d-4d03-927.iam.gserviceaccount.com",
+    "timeout_seconds": 300,
+    "url": "https://mr-worker-qkffifxhpa-uc.a.run.app",
+    "function_url": "https://us-central1-project-80ae182a-7f1d-4d03-927.cloudfunctions.net/mr-worker",
+    "unauthenticated_post_status": 403,
+    "public_invoker_binding_present": false
+  },
+  "workflow": {
+    "name": "projects/project-80ae182a-7f1d-4d03-927/locations/us-central1/workflows/mr-wordcount",
+    "state": "ACTIVE",
+    "service_account": "projects/project-80ae182a-7f1d-4d03-927/serviceAccounts/mr-runner@project-80ae182a-7f1d-4d03-927.iam.gserviceaccount.com",
+    "revision": "000001-ea5",
+    "source_matches_repository": true,
+    "call_log_level": "LOG_ALL_CALLS",
+    "execution_history_level": "EXECUTION_HISTORY_DETAILED"
+  },
+  "iam_verification": {
+    "mr_runner_project_roles": [
+      "roles/run.invoker",
+      "roles/storage.objectAdmin"
+    ],
+    "existing_conditional_binding_preserved": true,
+    "bindings_unchanged_between_verification_snapshots": true
+  },
+  "python": {
+    "existing_venv_version": "3.12.3",
+    "verification_version": "3.11.18",
+    "temporary_environment": "/tmp/phase3-venv",
+    "worker_runtime": "python311"
+  },
+  "runs": {
+    "normal": {
+      "submission_file": "phase3_mapreduce_normal.json",
+      "execution": "projects/321318688734/locations/us-central1/workflows/mr-wordcount/executions/8952b4ae-f113-4b9a-8f96-6d07417edabb",
+      "state": "SUCCEEDED",
+      "start_time": "2026-11-22T13:49:52.844950996Z",
+      "end_time": "2026-11-22T13:50:12.817842238Z",
+      "workflow_duration_s": 19.972891242,
+      "client_elapsed_s": 23.7,
+      "local_elapsed_s": 0.009,
+      "chaos": 0.0,
+      "matches_local": true,
+      "vocab_size": 2221,
+      "http_attempts": 16,
+      "successful_tasks": 16,
+      "observed_retries": 0,
+      "observed_failure_fraction": 0.0,
+      "attempts_per_task": [
+        {
+          "task": "map",
+          "index": 0,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 1,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 2,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 3,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 4,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 5,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 6,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 7,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 8,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 9,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 10,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 11,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 0,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 1,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 2,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 3,
+          "attempts": 1,
+          "retries": 0
+        }
+      ],
+      "simulated_failures": [],
+      "last_map_completed_at": "2026-11-22T13:50:01.369985167Z",
+      "first_reduce_started_at": "2026-11-22T13:50:01.491606376Z",
+      "barrier_verified": true
+    },
+    "chaos": {
+      "submission_file": "phase3_mapreduce.json",
+      "execution": "projects/321318688734/locations/us-central1/workflows/mr-wordcount/executions/fb4d5f0e-94a3-45a9-aed0-1733b5868904",
+      "state": "SUCCEEDED",
+      "start_time": "2026-11-22T13:50:32.785009503Z",
+      "end_time": "2026-11-22T13:51:08.862657251Z",
+      "workflow_duration_s": 36.077647748,
+      "client_elapsed_s": 39.4,
+      "local_elapsed_s": 0.051,
+      "chaos": 0.3,
+      "matches_local": true,
+      "vocab_size": 2221,
+      "http_attempts": 25,
+      "successful_tasks": 16,
+      "observed_retries": 9,
+      "observed_failure_fraction": 0.36,
+      "attempts_per_task": [
+        {
+          "task": "map",
+          "index": 0,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 1,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 2,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 3,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 4,
+          "attempts": 2,
+          "retries": 1
+        },
+        {
+          "task": "map",
+          "index": 5,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 6,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 7,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "map",
+          "index": 8,
+          "attempts": 3,
+          "retries": 2
+        },
+        {
+          "task": "map",
+          "index": 9,
+          "attempts": 2,
+          "retries": 1
+        },
+        {
+          "task": "map",
+          "index": 10,
+          "attempts": 2,
+          "retries": 1
+        },
+        {
+          "task": "map",
+          "index": 11,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 0,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 1,
+          "attempts": 1,
+          "retries": 0
+        },
+        {
+          "task": "reduce",
+          "index": 2,
+          "attempts": 5,
+          "retries": 4
+        },
+        {
+          "task": "reduce",
+          "index": 3,
+          "attempts": 1,
+          "retries": 0
+        }
+      ],
+      "simulated_failures": [
+        {
+          "timestamp": "2026-11-22T13:50:33.345182726Z",
+          "task": "map",
+          "task_index": 8,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "18fl1a9d3oam",
+          "worker_request_log_insert_id": "6b02f3290002aa482d1d407f",
+          "trace_id": "881a772674327c6d4fca14b074bb3a1c"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:33.392587193Z",
+          "task": "map",
+          "task_index": 9,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "18fl1a9d3oao",
+          "worker_request_log_insert_id": "6b02f329000171d4e8109192",
+          "trace_id": "51d66fe8fe3464a55f7be51c2135e424"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:33.502701857Z",
+          "task": "map",
+          "task_index": 4,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "1ifdug3d6dmv",
+          "worker_request_log_insert_id": "6b02f3290004e397095d1220",
+          "trace_id": "b6a6d777ae274a17d4c791c72e0110a9"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:33.553681962Z",
+          "task": "map",
+          "task_index": 10,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "1ifdug3d6dmx",
+          "worker_request_log_insert_id": "6b02f3290003cfd449ae9a0a",
+          "trace_id": "8989f3ade1b019f31db3bcaa61837e0d"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:35.465859872Z",
+          "task": "map",
+          "task_index": 8,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "utui9nd8wh1",
+          "worker_request_log_insert_id": "6b02f32b00058b5e1025fefa",
+          "trace_id": "414bdd3d37de4c7252950d447059311c"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:40.537646147Z",
+          "task": "reduce",
+          "task_index": 2,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "12kgtkwd1p8q",
+          "worker_request_log_insert_id": "6b02f33000071f58b55d1904",
+          "trace_id": "f72b248417328cbb58650adabec80cb9"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:41.799814301Z",
+          "task": "reduce",
+          "task_index": 2,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "utui9nd8wh7",
+          "worker_request_log_insert_id": "6b02f331000b45c5cf62c616",
+          "trace_id": "e6af1c3e5b0f75610f3b4f9423f3eab7"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:44.033837731Z",
+          "task": "reduce",
+          "task_index": 2,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "18fl1a9d3ob5",
+          "worker_request_log_insert_id": "6b02f333000ee9d4c531a92b",
+          "trace_id": "31f51ca88035f82eafa0d23c072960bd"
+        },
+        {
+          "timestamp": "2026-11-22T13:50:48.309942962Z",
+          "task": "reduce",
+          "task_index": 2,
+          "http_status": 503,
+          "error": "simulated worker crash",
+          "workflow_log_insert_id": "1ifdug3d6dol",
+          "worker_request_log_insert_id": "6b02f3380003997539cbbb86",
+          "trace_id": "515ca6ff9c6439b33d7f353917e2795e"
+        }
+      ],
+      "last_map_completed_at": "2026-11-22T13:50:40.179473849Z",
+      "first_reduce_started_at": "2026-11-22T13:50:40.290874383Z",
+      "barrier_verified": true
+    }
+  },
+  "public_wordcount": {
+    "url": "https://storage.googleapis.com/project-80ae182a-7f1d-4d03-927-eurecomgpt/wordcount.json",
+    "unauthenticated_download_succeeded": true,
+    "full_table_matches_local": true,
+    "vocab_size": 2221,
+    "sha256": "331df358b591cec3bf1309aa1fb50684076856129928e8d63f995b26cfb226d1"
+  },
+  "verification": {
+    "offline_tests_passed": 8,
+    "offline_score": "40/40",
+    "actual_cloud_record_and_public_wordcount_checks_passed_for_both_runs": true,
+    "full_suite_score": "40/87",
+    "full_suite_passed": 8,
+    "full_suite_errors": 6,
+    "full_suite_blocker": "submission/phase3_report.json is absent; later tasks must produce Spark/Parquet/BigQuery/report deliverables."
+  },
+  "resources_preserved": true
+}
