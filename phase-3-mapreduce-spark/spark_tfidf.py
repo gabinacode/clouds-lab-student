@@ -17,6 +17,7 @@ table — there are no offline unit tests for the Spark stages (Spark needs its 
 from __future__ import annotations
 
 import math
+from operator import add
 
 from mapreduce import tokenize   # reuse the same tokenizer as the MapReduce word count
 
@@ -26,9 +27,8 @@ def term_freq(docs_rdd):
 
     Emit a ``((term, doc_id), 1)`` for every token (use ``tokenize``), then sum per key.
     """
-    # TODO: flatMap each (doc_id, text) to ((term, doc_id), 1) pairs via tokenize(text),
-    #       then reduceByKey to sum the counts.
-    raise NotImplementedError("Phase 3: implement term_freq()")
+    pairs = docs_rdd.flatMap(lambda doc: [((term, doc[0]), 1) for term in tokenize(doc[1])])
+    return pairs.reduceByKey(add)
 
 
 def doc_freq(tf_rdd):
@@ -37,15 +37,14 @@ def doc_freq(tf_rdd):
     Each ``(term, doc_id)`` key is one document containing the term, so map to
     ``(term, 1)`` and sum per term.
     """
-    # TODO: map each ((term, doc_id), tf) to (term, 1), then reduceByKey to get (term, df).
-    raise NotImplementedError("Phase 3: implement doc_freq()")
+    return tf_rdd.map(lambda pair: (pair[0][0], 1)).reduceByKey(add)
 
 
 def build_tfidf_rdd(docs_rdd, num_docs: int):
     """Join TF and DF into an RDD of TF-IDF rows (provided) — transformations only.
 
     Nothing runs here: this just builds the lineage. Print ``rdd.toDebugString()`` to see
-    it — every indentation step is a shuffle boundary, i.e. a new stage.
+    it — each distinct ShuffledRDD marks a shuffle boundary for the action.
     """
     tf = term_freq(docs_rdd)                       # ((term, doc_id), tf)
     df = doc_freq(tf)                              # (term, df)
