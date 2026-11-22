@@ -1,0 +1,752 @@
+{
+  "phase": "3",
+  "environment": {
+    "colab": false
+  },
+  "corpus": {
+    "num_docs": 60
+  },
+  "mapreduce": {
+    "execution": "projects/321318688734/locations/us-central1/workflows/mr-wordcount/executions/fb4d5f0e-94a3-45a9-aed0-1733b5868904",
+    "state": "SUCCEEDED",
+    "job": "mr-20261122-135028",
+    "num_splits": 12,
+    "num_reducers": 4,
+    "chaos": 0.3,
+    "map_tasks": [
+      {
+        "docs": 5,
+        "pairs": 651,
+        "split": 2,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 714,
+        "split": 5,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 720,
+        "split": 9,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 667,
+        "split": 0,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 610,
+        "split": 11,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 590,
+        "split": 6,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 616,
+        "split": 10,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 634,
+        "split": 4,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 581,
+        "split": 3,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 670,
+        "split": 7,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 591,
+        "split": 8,
+        "task": "map"
+      },
+      {
+        "docs": 5,
+        "pairs": 686,
+        "split": 1,
+        "task": "map"
+      }
+    ],
+    "reduce_tasks": [
+      {
+        "keys_out": 585,
+        "pairs_in": 1662,
+        "partition": 3,
+        "task": "reduce"
+      },
+      {
+        "keys_out": 579,
+        "pairs_in": 2107,
+        "partition": 0,
+        "task": "reduce"
+      },
+      {
+        "keys_out": 529,
+        "pairs_in": 1943,
+        "partition": 1,
+        "task": "reduce"
+      },
+      {
+        "keys_out": 528,
+        "pairs_in": 2018,
+        "partition": 2,
+        "task": "reduce"
+      }
+    ],
+    "cloud_elapsed_s": 39.4,
+    "local_elapsed_s": 0.01,
+    "vocab_size": 2221,
+    "top_terms": [
+      [
+        "your",
+        126
+      ],
+      [
+        "have",
+        102
+      ],
+      [
+        "him",
+        95
+      ],
+      [
+        "my",
+        95
+      ],
+      [
+        "marcius",
+        89
+      ],
+      [
+        "his",
+        86
+      ],
+      [
+        "our",
+        74
+      ],
+      [
+        "menenius",
+        67
+      ],
+      [
+        "all",
+        66
+      ],
+      [
+        "their",
+        66
+      ]
+    ],
+    "wordcount_gcs_url": "https://storage.googleapis.com/project-80ae182a-7f1d-4d03-927-eurecomgpt/wordcount.json",
+    "matches_local": true,
+    "normal_run": {
+      "execution": "projects/321318688734/locations/us-central1/workflows/mr-wordcount/executions/8952b4ae-f113-4b9a-8f96-6d07417edabb",
+      "state": "SUCCEEDED",
+      "job": "mr-20261122-134948",
+      "num_splits": 12,
+      "num_reducers": 4,
+      "chaos": 0.0,
+      "map_tasks": [
+        {
+          "docs": 5,
+          "pairs": 670,
+          "split": 7,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 720,
+          "split": 9,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 610,
+          "split": 11,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 591,
+          "split": 8,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 581,
+          "split": 3,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 686,
+          "split": 1,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 667,
+          "split": 0,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 651,
+          "split": 2,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 634,
+          "split": 4,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 714,
+          "split": 5,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 590,
+          "split": 6,
+          "task": "map"
+        },
+        {
+          "docs": 5,
+          "pairs": 616,
+          "split": 10,
+          "task": "map"
+        }
+      ],
+      "reduce_tasks": [
+        {
+          "keys_out": 585,
+          "pairs_in": 1662,
+          "partition": 3,
+          "task": "reduce"
+        },
+        {
+          "keys_out": 579,
+          "pairs_in": 2107,
+          "partition": 0,
+          "task": "reduce"
+        },
+        {
+          "keys_out": 529,
+          "pairs_in": 1943,
+          "partition": 1,
+          "task": "reduce"
+        },
+        {
+          "keys_out": 528,
+          "pairs_in": 2018,
+          "partition": 2,
+          "task": "reduce"
+        }
+      ],
+      "cloud_elapsed_s": 23.7,
+      "local_elapsed_s": 0.009,
+      "vocab_size": 2221,
+      "top_terms": [
+        [
+          "your",
+          126
+        ],
+        [
+          "have",
+          102
+        ],
+        [
+          "him",
+          95
+        ],
+        [
+          "my",
+          95
+        ],
+        [
+          "marcius",
+          89
+        ],
+        [
+          "his",
+          86
+        ],
+        [
+          "our",
+          74
+        ],
+        [
+          "menenius",
+          67
+        ],
+        [
+          "all",
+          66
+        ],
+        [
+          "their",
+          66
+        ]
+      ],
+      "wordcount_gcs_url": "https://storage.googleapis.com/project-80ae182a-7f1d-4d03-927-eurecomgpt/wordcount.json",
+      "matches_local": true
+    },
+    "run_observations": {
+      "normal": {
+        "submission_file": "phase3_mapreduce_normal.json",
+        "execution": "projects/321318688734/locations/us-central1/workflows/mr-wordcount/executions/8952b4ae-f113-4b9a-8f96-6d07417edabb",
+        "state": "SUCCEEDED",
+        "start_time": "2026-11-22T13:49:52.844950996Z",
+        "end_time": "2026-11-22T13:50:12.817842238Z",
+        "workflow_duration_s": 19.972891242,
+        "client_elapsed_s": 23.7,
+        "local_elapsed_s": 0.009,
+        "chaos": 0.0,
+        "matches_local": true,
+        "vocab_size": 2221,
+        "http_attempts": 16,
+        "successful_tasks": 16,
+        "observed_retries": 0,
+        "observed_failure_fraction": 0.0,
+        "attempts_per_task": [
+          {
+            "task": "map",
+            "index": 0,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 1,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 2,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 3,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 4,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 5,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 6,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 7,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 8,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 9,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 10,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 11,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 0,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 1,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 2,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 3,
+            "attempts": 1,
+            "retries": 0
+          }
+        ],
+        "simulated_failures": [],
+        "last_map_completed_at": "2026-11-22T13:50:01.369985167Z",
+        "first_reduce_started_at": "2026-11-22T13:50:01.491606376Z",
+        "barrier_verified": true
+      },
+      "chaos": {
+        "submission_file": "phase3_mapreduce.json",
+        "execution": "projects/321318688734/locations/us-central1/workflows/mr-wordcount/executions/fb4d5f0e-94a3-45a9-aed0-1733b5868904",
+        "state": "SUCCEEDED",
+        "start_time": "2026-11-22T13:50:32.785009503Z",
+        "end_time": "2026-11-22T13:51:08.862657251Z",
+        "workflow_duration_s": 36.077647748,
+        "client_elapsed_s": 39.4,
+        "local_elapsed_s": 0.051,
+        "chaos": 0.3,
+        "matches_local": true,
+        "vocab_size": 2221,
+        "http_attempts": 25,
+        "successful_tasks": 16,
+        "observed_retries": 9,
+        "observed_failure_fraction": 0.36,
+        "attempts_per_task": [
+          {
+            "task": "map",
+            "index": 0,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 1,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 2,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 3,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 4,
+            "attempts": 2,
+            "retries": 1
+          },
+          {
+            "task": "map",
+            "index": 5,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 6,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 7,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "map",
+            "index": 8,
+            "attempts": 3,
+            "retries": 2
+          },
+          {
+            "task": "map",
+            "index": 9,
+            "attempts": 2,
+            "retries": 1
+          },
+          {
+            "task": "map",
+            "index": 10,
+            "attempts": 2,
+            "retries": 1
+          },
+          {
+            "task": "map",
+            "index": 11,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 0,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 1,
+            "attempts": 1,
+            "retries": 0
+          },
+          {
+            "task": "reduce",
+            "index": 2,
+            "attempts": 5,
+            "retries": 4
+          },
+          {
+            "task": "reduce",
+            "index": 3,
+            "attempts": 1,
+            "retries": 0
+          }
+        ],
+        "simulated_failures": [
+          {
+            "timestamp": "2026-11-22T13:50:33.345182726Z",
+            "task": "map",
+            "task_index": 8,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "18fl1a9d3oam",
+            "worker_request_log_insert_id": "6b02f3290002aa482d1d407f",
+            "trace_id": "881a772674327c6d4fca14b074bb3a1c"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:33.392587193Z",
+            "task": "map",
+            "task_index": 9,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "18fl1a9d3oao",
+            "worker_request_log_insert_id": "6b02f329000171d4e8109192",
+            "trace_id": "51d66fe8fe3464a55f7be51c2135e424"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:33.502701857Z",
+            "task": "map",
+            "task_index": 4,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "1ifdug3d6dmv",
+            "worker_request_log_insert_id": "6b02f3290004e397095d1220",
+            "trace_id": "b6a6d777ae274a17d4c791c72e0110a9"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:33.553681962Z",
+            "task": "map",
+            "task_index": 10,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "1ifdug3d6dmx",
+            "worker_request_log_insert_id": "6b02f3290003cfd449ae9a0a",
+            "trace_id": "8989f3ade1b019f31db3bcaa61837e0d"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:35.465859872Z",
+            "task": "map",
+            "task_index": 8,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "utui9nd8wh1",
+            "worker_request_log_insert_id": "6b02f32b00058b5e1025fefa",
+            "trace_id": "414bdd3d37de4c7252950d447059311c"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:40.537646147Z",
+            "task": "reduce",
+            "task_index": 2,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "12kgtkwd1p8q",
+            "worker_request_log_insert_id": "6b02f33000071f58b55d1904",
+            "trace_id": "f72b248417328cbb58650adabec80cb9"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:41.799814301Z",
+            "task": "reduce",
+            "task_index": 2,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "utui9nd8wh7",
+            "worker_request_log_insert_id": "6b02f331000b45c5cf62c616",
+            "trace_id": "e6af1c3e5b0f75610f3b4f9423f3eab7"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:44.033837731Z",
+            "task": "reduce",
+            "task_index": 2,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "18fl1a9d3ob5",
+            "worker_request_log_insert_id": "6b02f333000ee9d4c531a92b",
+            "trace_id": "31f51ca88035f82eafa0d23c072960bd"
+          },
+          {
+            "timestamp": "2026-11-22T13:50:48.309942962Z",
+            "task": "reduce",
+            "task_index": 2,
+            "http_status": 503,
+            "error": "simulated worker crash",
+            "workflow_log_insert_id": "1ifdug3d6dol",
+            "worker_request_log_insert_id": "6b02f3380003997539cbbb86",
+            "trace_id": "515ca6ff9c6439b33d7f353917e2795e"
+          }
+        ],
+        "last_map_completed_at": "2026-11-22T13:50:40.179473849Z",
+        "first_reduce_started_at": "2026-11-22T13:50:40.290874383Z",
+        "barrier_verified": true
+      }
+    },
+    "chaos_retries": 9
+  },
+  "tfidf": {
+    "parquet_gcs_url": "https://storage.googleapis.com/project-80ae182a-7f1d-4d03-927-eurecomgpt/tfidf.parquet",
+    "num_rows": 5975,
+    "spark_elapsed_s": 6.5,
+    "spark_version": "4.3.0",
+    "python_version": "3.11.18",
+    "runtime": "local Jupyter",
+    "source_commit": "df818f374bc347f6a7cdea7f3e08a6a0191e246b",
+    "job_id": 0,
+    "num_stages": 4,
+    "num_tasks": 24,
+    "stages": [
+      {
+        "stage_id": 0,
+        "num_tasks": 4,
+        "shuffle_write_bytes": 58261,
+        "shuffle_read_bytes": 0
+      },
+      {
+        "stage_id": 1,
+        "num_tasks": 4,
+        "shuffle_write_bytes": 32245,
+        "shuffle_read_bytes": 58261
+      },
+      {
+        "stage_id": 2,
+        "num_tasks": 8,
+        "shuffle_write_bytes": 79248,
+        "shuffle_read_bytes": 90506
+      },
+      {
+        "stage_id": 3,
+        "num_tasks": 8,
+        "shuffle_write_bytes": 0,
+        "shuffle_read_bytes": 79248
+      }
+    ]
+  },
+  "bigquery": {
+    "table": "project-80ae182a-7f1d-4d03-927.eurecomgpt.tfidf",
+    "top_by_tfidf": [
+      [
+        "voices",
+        56,
+        17.9176
+      ],
+      [
+        "receive",
+        5,
+        16.3774
+      ],
+      [
+        "belly",
+        4,
+        14.9787
+      ],
+      [
+        "voices",
+        59,
+        14.3341
+      ],
+      [
+        "letter",
+        37,
+        13.6048
+      ],
+      [
+        "condition",
+        31,
+        13.6048
+      ],
+      [
+        "citizen",
+        1,
+        13.0976
+      ],
+      [
+        "lamb",
+        33,
+        12.283
+      ],
+      [
+        "officer",
+        44,
+        11.9829
+      ],
+      [
+        "enough",
+        35,
+        11.9829
+      ]
+    ],
+    "num_rows": 5975,
+    "location": "US",
+    "load_job_id": "123eaeb1-4875-43e1-91fa-ec458b5fa7ce",
+    "query_job_id": "7942ff1c-4637-4c1f-a330-84c287ea0b25",
+    "query": "SELECT term, doc_id, tfidf FROM `project-80ae182a-7f1d-4d03-927.eurecomgpt.tfidf` ORDER BY tfidf DESC LIMIT 10"
+  },
+  "comparison": {
+    "notes": "see phase3_comparison.md"
+  }
+}
