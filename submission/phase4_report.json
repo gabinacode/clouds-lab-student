@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-321318688734.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/project-80ae182a-7f1d-4d03-927-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-337d8b",
+    "chat_replies": 3,
+    "instance": "75af80f9",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " call.\n\nISABELLA:\nHe come. where the trank, it say,\nWe done main thou stay mitte",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "56cb2e3d",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
